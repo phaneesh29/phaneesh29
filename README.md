@@ -17,6 +17,7 @@ npm run dev
 ```
 
 ## Assets
+- `public/images/favico.ico` (logo & `src/app/favicon.ico`)
 - `public/images/sakura-day.jpg`
-- `public/images/anime-avatar.jpg` (also `src/app/icon.jpg`)
+- `public/images/anime-avatar.jpg`
 - All portfolio copy lives in [`src/data/portfolio.ts`](src/data/portfolio.ts).

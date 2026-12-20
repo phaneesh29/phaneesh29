@@ -23,9 +23,9 @@ export function Navbar({ onOpenCommand }: NavbarProps) {
         <a href="#top" className="flex items-center gap-3 group">
           <span className="w-8 h-8 border border-border overflow-hidden bg-surface shrink-0">
             <img
-              src="/images/anime-avatar.jpg"
+              src="/images/favico.ico"
               alt={PROFILE.name}
-              className="w-full h-full object-cover object-top"
+              className="w-full h-full object-contain"
             />
           </span>
           <span className="text-sm font-medium tracking-tight text-ink">
