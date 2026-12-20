@@ -28,7 +28,7 @@ export const ABOUT_STORY = {
   eyebrow: "About",
   headline: "Useful software, built with care.",
   paragraphs: [
-    "I build products around real problems — from private P2P utilities to distributed AI workflows. I care just as much about how systems hold up underneath as how calm they feel to use.",
+    "I build products around real problems — from private P2P utilities to distributed AI workflows. I care just as much about how systems hold up underneath as how clean they feel to use.",
   ],
   pillars: [
     {
@@ -203,7 +203,7 @@ export const ACHIEVEMENTS = [
 export const STACK = [
   { group: "Languages", items: ["JavaScript", "TypeScript", "Python", "C", "SQL"] },
   { group: "Frontend", items: ["React", "Next.js", "Tailwind CSS", "HTML5", "CSS3"] },
-  { group: "Backend", items: ["Node.js", "Express", "Hono", "Socket.IO", "WebRTC", "BullMQ"] },
+  { group: "Backend", items: ["Node.js", "Express", "Fastify", "Hono", "Socket.IO", "WebRTC", "BullMQ"] },
   { group: "Data & Infra", items: ["PostgreSQL", "MongoDB", "Qdrant", "Redis", "MinIO", "Docker", "Linux", "Drizzle ORM"] },
   { group: "AI & Systems", items: ["OpenAI Agent SDK", "Vercel AI SDK", "Gemini", "RAG", "AI Agents", "MCP"] },
 ];

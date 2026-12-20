@@ -6,7 +6,7 @@
 
 **AI & Full-Stack Systems · Bengaluru, India**
 
-CS (AI & ML) undergrad at PES University building practical software with strong backend fundamentals and calm, minimal interfaces.
+CS (AI & ML) undergrad at PES University building practical software with strong backend fundamentals and clean, minimal interfaces.
 
 <br />
 
@@ -24,7 +24,7 @@ CS (AI & ML) undergrad at PES University building practical software with strong
 
 > **Useful software, built with care.**
 
-I build products around real problems — from private P2P utilities to distributed AI workflows. I care just as much about how systems hold up underneath as how calm they feel to use.
+I build products around real problems — from private P2P utilities to distributed AI workflows. I care just as much about how systems hold up underneath as how clean they feel to use.
 
 - **Systems** — Queues, signaling, routing, latency, cost.
 - **Craft** — Reliable backends with minimal interfaces.
@@ -68,6 +68,7 @@ I build products around real problems — from private P2P utilities to distribu
 
 ![Node.js](https://img.shields.io/badge/Node.js-7E1F2F?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-7E1F2F?style=flat-square&logo=express&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-7E1F2F?style=flat-square&logo=fastify&logoColor=white)
 ![Hono](https://img.shields.io/badge/Hono-7E1F2F?style=flat-square&logo=hono&logoColor=white)
 ![WebRTC](https://img.shields.io/badge/WebRTC-7E1F2F?style=flat-square&logo=webrtc&logoColor=white)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-7E1F2F?style=flat-square&logo=socketdotio&logoColor=white)
