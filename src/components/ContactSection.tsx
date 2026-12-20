@@ -52,6 +52,9 @@ export function ContactSection() {
             <h2 className="text-3xl sm:text-4xl font-medium tracking-[-0.025em] text-ink">
               Let&apos;s talk.
             </h2>
+            <p className="mt-3 text-sm text-ink-secondary leading-relaxed max-w-xs">
+              Available for freelance MVPs, AI integrations, and engineering roles.
+            </p>
           </div>
 
           <div className="space-y-3 pt-2 text-sm">

@@ -21,8 +21,23 @@ export const PROFILE = {
   github: "https://github.com/phaneesh29",
   linkedin: "https://www.linkedin.com/in/sreephaneesh-kanugovi",
   degree: "B.Tech CSE (AI & ML), PES University · 2023–2027",
-  availability: "Open to roles & select projects",
+  availability: "Available for freelance & full-time",
 };
+
+export const SERVICES = [
+  {
+    title: "Full-Stack & MVPs",
+    detail: "Next.js, TypeScript, Fastify, Node.js, and PostgreSQL shipped end to end.",
+  },
+  {
+    title: "AI Agents & RAG",
+    detail: "Vector search, grounded RAG pipelines, and multi-agent automation.",
+  },
+  {
+    title: "Real-Time & Backends",
+    detail: "WebRTC P2P apps, Socket.IO signaling, queues, and serverless APIs.",
+  },
+];
 
 export const ABOUT_STORY = {
   eyebrow: "About",

@@ -2,12 +2,33 @@
 
 import React from "react";
 import { ArrowUpRight } from "lucide-react";
-import { ACHIEVEMENTS, EDUCATION, STACK } from "@/data/portfolio";
+import { ACHIEVEMENTS, EDUCATION, SERVICES, STACK } from "@/data/portfolio";
 
 export function ArsenalAndTimeline() {
   return (
     <section id="stack" className="py-20 sm:py-24 px-5 sm:px-8 border-t border-border bg-surface-muted/40">
       <div className="mx-auto max-w-6xl space-y-16">
+        {/* Freelance Services */}
+        <div>
+          <p className="text-[11px] font-mono uppercase tracking-[0.16em] text-accent mb-2">
+            Services
+          </p>
+          <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-ink mb-6">
+            What I build
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 border-t border-border pt-6">
+            {SERVICES.map((svc, idx) => (
+              <div key={svc.title}>
+                <p className="text-[11px] font-mono text-ink-muted mb-1.5">0{idx + 1}</p>
+                <h3 className="text-base font-medium text-ink">{svc.title}</h3>
+                <p className="text-sm text-ink-secondary mt-1.5 leading-relaxed">
+                  {svc.detail}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+
         {/* Minimal horizontal stack ledger */}
         <div>
           <p className="text-[11px] font-mono uppercase tracking-[0.16em] text-accent mb-2">

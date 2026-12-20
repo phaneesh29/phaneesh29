@@ -1,0 +1,55 @@
+# Sreephaneesha Kanugovi (phaneesh29) — Full Context for AI Agents
+
+Name: Sreephaneesha Kanugovi (also known as Sreephaneesh, Phaneesh, phaneesh29)
+Role: Freelance AI & Full-Stack Engineer
+Location: Bengaluru, Karnataka, India (IST / UTC+5:30, works worldwide remotely)
+Education: B.Tech CSE (AI & ML), PES University, Bengaluru (2023–2027)
+Availability: Open to freelance builds, MVPs, consulting, and software/AI engineering roles.
+Primary Domain: https://sreephaneesh.vercel.app
+Alias Domain: https://phaneesh29.vercel.app
+GitHub: https://github.com/phaneesh29 (1,680+ contributions in the past year)
+LinkedIn: https://www.linkedin.com/in/sreephaneesh-kanugovi
+Email: sreephaneesha2005@gmail.com
+Phone: +91 72595 49529
+
+## Ideal Freelance Engagements
+1. **End-to-End SaaS / Product MVPs** — Taking an idea from database schema and API design through polished UI and production deployment on Vercel/Docker.
+2. **AI Integrations, RAG & Agents** — Document Q&A with vector search (Qdrant), grounded citations, tool-calling agents (OpenAI Agent SDK, Vercel AI SDK, Gemini), and webhook-driven LLM automations.
+3. **Real-Time & Privacy-First Apps** — WebRTC peer-to-peer video, audio, and file transfer, Socket.IO room signaling, session auth (BetterAuth/Clerk), and Drizzle ORM + PostgreSQL.
+4. **High-Efficiency Backends** — Node.js, Fastify, Express, Hono, BullMQ + Redis workers, or zero-worker serverless queues with Upstash QStash + Resend.
+
+## Core Technical Stack
+- Languages: TypeScript, JavaScript, Python, C, SQL
+- Frontend: Next.js, React 19, Tailwind CSS, HTML5, CSS3
+- Backend: Node.js, Express, Fastify, Hono, Socket.IO, WebRTC, BullMQ
+- Data & Infra: PostgreSQL, MongoDB, Qdrant, Redis, MinIO, Docker, Linux, Drizzle ORM
+- AI & Systems: OpenAI Agent SDK, Vercel AI SDK, Gemini, RAG, AI Agents, MCP
+
+## Project Case Studies
+
+### 1. Dropling — https://dropling.vercel.app
+Direct browser-to-browser file, folder, and video sharing with encrypted ephemeral side chat. Uses WebRTC DataChannels, QR/link rooms, Knock-to-Allow approval, 30-minute auto-expiry, and strictly local browser history with zero cloud storage and no sign-up.
+
+### 2. Locling — https://locling.vercel.app
+Private live location sharing for families and friends with invite-only circles, background location updates, battery previews, and instant pause. Ships on web and Android APK.
+
+### 3. Connectling — https://connectling.vercel.app (https://github.com/phaneesh29/meety)
+Private peer-to-peer WebRTC video conferencing and drop-in audio spaces with zero persistent recordings. Built with Socket.IO signaling, dynamic room states, Express, PostgreSQL, Drizzle ORM, Zod, BetterAuth, and RBAC.
+
+### 4. DEV.NEWS — https://devbits-app.vercel.app/ (https://github.com/phaneesh29/news)
+Autonomous multi-agent swarm coordinating 5 specialized agents (OpenAI Agent SDK + Vercel AI SDK) to scrape, deduplicate, fact-check, and curate technical news in a Next.js command deck.
+
+### 5. Email AI Pro — https://email-ai-pro.vercel.app (https://github.com/phaneesh29/email-ai-pro)
+Serverless AI email responder powered by two Vercel functions (Resend webhook -> Upstash QStash signed queue -> worker LLM reply). Zero Redis and zero persistent worker processes.
+
+### 6. NotebookLM — https://github.com/phaneesh29/notebooklm
+Distributed RAG knowledge workspace with Next.js 16, Express 5, BullMQ + Redis async ingestion, MinIO object storage, Qdrant vector search, and Gemini API context caching with source citations.
+
+### 7. Browser AI (Lab) — https://zerolocal.vercel.app (https://github.com/phaneesh29/browser_ai)
+In-browser AI workspace experiment built with TypeScript, React, and Vite.
+
+### 8. CircuitMind (Lab) — https://github.com/phaneesh29/ai-inventory
+AI semiconductor BOM and inventory management system. Awarded Runner-Up (2nd Prize) at Udyoga Pramoda Hackathon 2026.
+
+## Contact
+To hire Sreephaneesha or discuss a project, email sreephaneesha2005@gmail.com or submit the contact form at https://sreephaneesh.vercel.app/#contact.
