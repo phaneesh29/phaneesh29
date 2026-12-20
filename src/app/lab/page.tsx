@@ -41,14 +41,14 @@ export default function LabPage() {
           <nav className="flex items-center gap-4 sm:gap-7" aria-label="Primary">
             <Link
               href="/#work"
-              className="text-xs tracking-[0.06em] uppercase text-ink-secondary hover:text-ink transition-colors px-2 py-2.5 min-h-[36px] inline-flex items-center"
+              className="text-xs font-medium tracking-[0.08em] uppercase text-ink-secondary hover:text-ink transition-colors px-2 py-2.5 min-h-[36px] inline-flex items-center"
             >
               Work
             </Link>
             <Link
               href="/lab"
               aria-current="page"
-              className="text-xs tracking-[0.06em] uppercase text-accent font-medium px-2 py-2.5 min-h-[36px] min-w-[40px] inline-flex items-center justify-center"
+              className="text-xs font-medium tracking-[0.08em] uppercase text-accent px-2 py-2.5 min-h-[36px] min-w-[40px] inline-flex items-center justify-center"
             >
               Lab
             </Link>
@@ -78,7 +78,7 @@ export default function LabPage() {
             </p>
             <h1 className="text-[clamp(2.2rem,5vw,3.6rem)] leading-[1.06] tracking-[-0.03em] font-medium text-ink">
               Lab &amp;{" "}
-              <span className="font-serif italic text-[1.12em] font-normal text-accent">
+              <span className="font-serif italic text-[1.16em] font-normal text-accent tracking-[-0.005em] pl-[0.03em]">
                 experiments.
               </span>
             </h1>

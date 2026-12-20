@@ -81,7 +81,7 @@ export function GitHubHeatmap() {
             <h2 className="text-2xl sm:text-3xl font-medium tracking-[-0.02em] text-ink">
               GitHub Activity
               {total !== null && (
-                <span className="ml-3 text-sm font-mono font-normal text-ink-muted">
+                <span className="block sm:inline-block mt-1 sm:mt-0 sm:ml-3 text-sm font-mono font-normal text-ink-muted">
                   {total.toLocaleString()} contributions · past year
                 </span>
               )}

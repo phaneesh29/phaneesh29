@@ -5,7 +5,7 @@ export function AboutSection() {
   return (
     <section id="about" className="py-16 sm:py-20 px-5 sm:px-8 border-t border-border bg-surface-muted/35">
       <div className="mx-auto max-w-6xl">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           <div className="lg:col-span-5">
             <p className="text-[11px] font-mono uppercase tracking-[0.16em] text-accent mb-2">
               {ABOUT_STORY.eyebrow}
@@ -15,9 +15,9 @@ export function AboutSection() {
             </h2>
           </div>
 
-          <div className="lg:col-span-7 space-y-4">
+          <div className="lg:col-span-7 space-y-4 max-w-[56ch]">
             {ABOUT_STORY.paragraphs.map((text, idx) => (
-              <p key={idx} className="text-sm sm:text-[15px] text-ink-secondary leading-relaxed">
+              <p key={idx} className="text-[15px] text-ink-secondary leading-[1.68]">
                 {text}
               </p>
             ))}

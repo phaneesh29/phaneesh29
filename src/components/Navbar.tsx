@@ -41,7 +41,7 @@ export function Navbar({ onOpenCommand }: NavbarProps) {
             <Link
               key={link.href}
               href={link.href}
-              className="text-xs tracking-[0.06em] uppercase text-ink-secondary hover:text-ink transition-colors py-2 px-1"
+              className="text-xs font-medium tracking-[0.08em] uppercase text-ink-secondary hover:text-ink transition-colors py-2 px-1"
             >
               {link.label}
             </Link>

@@ -30,15 +30,15 @@ export function Hero({ artView, onArtViewChange }: HeroProps) {
 
           <h1 className="text-[clamp(2.5rem,5.4vw,4.5rem)] leading-[1.03] tracking-[-0.035em] font-medium text-ink">
             {PROFILE.name}
-            <span className="block mt-2 text-ink-secondary font-normal text-[0.72em] leading-[1.15]">
+            <span className="block mt-2.5 text-ink-secondary font-normal text-[0.68em] leading-[1.15] tracking-[-0.02em]">
               AI &amp; full-stack{" "}
-              <span className="font-serif italic text-[1.18em] text-accent">
+              <span className="font-serif italic text-[1.22em] text-accent tracking-[-0.005em] pl-[0.04em] pr-[0.04em]">
                 systems.
               </span>
             </span>
           </h1>
 
-          <p className="mt-6 text-base text-ink-secondary max-w-md leading-relaxed">
+          <p className="mt-6 text-base text-ink-secondary max-w-[44ch] leading-[1.65]">
             CS (AI &amp; ML) undergrad at PES University. I build practical software with strong backend fundamentals and clean, minimal interfaces.
           </p>
 
