@@ -7,9 +7,19 @@ import { GitHubIcon } from "@/components/BrandIcons";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Lab — Sreephaneesha Kanugovi",
+  title: "Lab & Experiments",
   description:
-    "Small experiments, weekend builds, home lab notes, and systems explorations by Sreephaneesha Kanugovi.",
+    "Smaller builds, prototypes, and explorations by Sreephaneesha Kanugovi (phaneesh29), including Browser AI and CircuitMind.",
+  alternates: {
+    canonical: "/lab",
+  },
+  openGraph: {
+    title: "Lab & Experiments — Sreephaneesha Kanugovi",
+    description:
+      "Smaller builds, prototypes, and explorations including Browser AI and CircuitMind.",
+    url: "https://sreephaneesh.vercel.app/lab",
+    type: "website",
+  },
 };
 
 export default function LabPage() {

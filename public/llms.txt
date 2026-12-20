@@ -1,0 +1,28 @@
+# Sreephaneesha Kanugovi (phaneesh29)
+
+> CS (AI & ML) undergrad at PES University, Bengaluru. Builds practical software with strong backend fundamentals and clean, minimal interfaces.
+
+## Domains
+- Primary: https://sreephaneesh.vercel.app
+- Alias: https://phaneesh29.vercel.app
+- Lab: https://sreephaneesh.vercel.app/lab
+
+## Profiles & Contact
+- GitHub: https://github.com/phaneesh29
+- LinkedIn: https://www.linkedin.com/in/sreephaneesh-kanugovi
+- Email: sreephaneesha2005@gmail.com
+
+## Selected Projects
+- [Dropling](https://dropling.vercel.app): Direct browser-to-browser file, folder, and video sharing with encrypted ephemeral side chat.
+- [Locling](https://locling.vercel.app): Private live location sharing for families and friends with invite-only circles and instant pause.
+- [Connectling](https://connectling.vercel.app): Private peer-to-peer WebRTC video conferencing and drop-in audio spaces with zero persistent recordings.
+- [DEV.NEWS](https://devbits-app.vercel.app/): Autonomous multi-agent swarm coordinating 5 specialized agents to curate technical news.
+- [Email AI Pro](https://email-ai-pro.vercel.app): Serverless AI email responder built on two Vercel functions, Upstash QStash, and zero Redis.
+- [NotebookLM](https://github.com/phaneesh29/notebooklm): Distributed RAG knowledge workspace with Qdrant vector search, BullMQ workers, and grounded citations.
+
+## Lab & Experiments
+- [Browser AI](https://zerolocal.vercel.app): In-browser AI workspace experiment.
+- [CircuitMind](https://github.com/phaneesh29/ai-inventory): AI semiconductor BOM and inventory tool (Runner-Up, Udyoga Pramoda Hackathon 2026).
+
+## Stack
+TypeScript, JavaScript, Python, C, SQL, React, Next.js, Tailwind CSS, Node.js, Express, Fastify, Hono, Socket.IO, WebRTC, BullMQ, PostgreSQL, MongoDB, Qdrant, Redis, MinIO, Docker, Linux, Drizzle ORM, OpenAI Agent SDK, Vercel AI SDK, Gemini, RAG, MCP.
