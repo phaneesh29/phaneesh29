@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  /* Corporate Japanese Minimalism — Light Only */
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --surface-muted: #f2f0eb;
+  --ink: #171614;
+  --ink-secondary: #52504b;
+  --ink-muted: #7d7a73;
+  --border: #e5e2db;
+  --border-strong: #c9c5bc;
+  --accent: #7e1f2f; /* Restrained oxblood crimson matching striped polo */
+  --accent-contrast: #ffffff;
+  --live: #1e6b52;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-ink: var(--ink);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-live: var(--live);
+  --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument), Georgia, serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--ink);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+}
