@@ -65,7 +65,7 @@ export function PortraitMorphStage({ view, onViewChange }: PortraitMorphStagePro
                 type="button"
                 onClick={() => onViewChange(item.id)}
                 className={cn(
-                  "relative px-3.5 py-1.5 text-[11px] font-mono uppercase tracking-[0.08em] transition-colors cursor-pointer",
+                  "relative px-4 py-2 min-h-[38px] text-[11px] font-mono uppercase tracking-[0.08em] transition-colors cursor-pointer",
                   active ? "text-bg" : "text-ink-muted hover:text-ink"
                 )}
               >

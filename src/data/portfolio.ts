@@ -21,9 +21,91 @@ export const PROFILE = {
   github: "https://github.com/phaneesh29",
   linkedin: "https://www.linkedin.com/in/sreephaneesh-kanugovi",
   degree: "B.Tech CSE (AI & ML), PES University · 2023–2027",
-  cgpa: "7.71 / 10",
   availability: "Open to roles & select projects",
 };
+
+export const ABOUT_STORY = {
+  eyebrow: "About",
+  headline: "Built for real use, shaped under the hood.",
+  paragraphs: [
+    "I build software that solves real problems I actually run into — Dropling and Locling started for my own everyday use, and Connectling came from a wish I’ve carried since 2020 to build my own meeting app (mesh WebRTC today, not SFU, and that trade-off still teaches me a lot).",
+    "What sets me apart is caring equally about what happens beneath the surface — queues, signaling, routing, latency, and cost — and keeping the interface calm and usable.",
+  ],
+  pillars: [
+    {
+      label: "Under the Hood",
+      detail: "Queues, WebRTC signaling, model routing, latency, and keeping cloud overhead near zero.",
+    },
+    {
+      label: "Systems + Design",
+      detail: "Pairing reliable backend architecture with restrained, readable interfaces.",
+    },
+    {
+      label: "Home Lab & Tinkering",
+      detail: "Setting up an old desktop PC with Linux, Docker, and Cloudflare Tunnels to self-host and learn by doing.",
+    },
+  ],
+};
+
+export interface LabItem {
+  id: string;
+  title: string;
+  status: "Live" | "Hackathon" | "Ongoing";
+  year: string;
+  summary: string;
+  notes: string[];
+  tech: string[];
+  github?: string;
+  live?: string;
+}
+
+export const LAB_EXPERIMENTS: LabItem[] = [
+  {
+    id: "browser-ai",
+    title: "Browser AI",
+    status: "Live",
+    year: "2026",
+    summary: "An in-browser AI workspace experiment exploring fast, responsive client-side interaction patterns.",
+    notes: [
+      "Built as a lightweight playground for testing AI UX directly inside the browser.",
+      "Long-term step toward exploring browser-native workspace tools.",
+    ],
+    tech: ["TypeScript", "React", "Vite"],
+    github: "https://github.com/phaneesh29/browser_ai",
+    live: "https://browser-ai-iota.vercel.app",
+  },
+  {
+    id: "circuitmind",
+    title: "CircuitMind",
+    status: "Hackathon",
+    year: "2026",
+    summary: "AI-assisted semiconductor BOM and inventory tool built for Udyoga Pramoda Hackathon 2026 (2nd Prize).",
+    notes: [
+      "Parses structured CSV and raw BOM text into manageable component inventories.",
+      "Focused on practical tooling for hardware builders rather than generic chat wrappers.",
+    ],
+    tech: ["TypeScript", "AI Parsing", "CSV / BOM"],
+    github: "https://github.com/phaneesh29/ai-inventory",
+  },
+];
+
+export const LAB_EXPLORATIONS = [
+  {
+    title: "Home Lab on an Old Desktop PC",
+    tag: "Self-Hosting",
+    detail: "Configuring Linux, Docker, and Cloudflare Tunnels to host personal services, experiment safely, and learn networking hands-on.",
+  },
+  {
+    title: "Browser-Native Workspaces",
+    tag: "Long-Term Goal",
+    detail: "Exploring how local state, clean UI, and practical AI tooling can feel cohesive right inside a single browser tab.",
+  },
+  {
+    title: "Distributed Systems & Local AI",
+    tag: "Next 12 Months",
+    detail: "Going deeper on signaling architectures (mesh vs. SFU), durable queues, and running smaller local models efficiently.",
+  },
+];
 
 export const PROJECTS: ProjectItem[] = [
   {
@@ -119,17 +201,6 @@ export const PROJECTS: ProjectItem[] = [
   },
 ];
 
-export const EXPERIENCE = [
-  {
-    role: "Research Intern — ZeroTrace",
-    org: "PESU Intelligent Labs (PESU PI)",
-    location: "Bengaluru",
-    period: "June – July 2026",
-    summary:
-      "Researched LLM watermarking and synthetic text detection for AI traceability and text provenance evaluation.",
-  },
-];
-
 export const ACHIEVEMENTS = [
   {
     title: "Runner-Up (2nd Prize)",
@@ -148,6 +219,6 @@ export const STACK = [
 ];
 
 export const EDUCATION = [
-  { school: "PES University", location: "Bengaluru", detail: "B.Tech CSE (AI & ML)", period: "2023–2027", meta: "CGPA 7.71/10" },
-  { school: "Narayana PU College", location: "Ballari", detail: "II PUC (Class XII)", period: "2023", meta: "81%" },
+  { school: "PES University", location: "Bengaluru", detail: "B.Tech CSE (AI & ML)", period: "2023–2027" },
+  { school: "Narayana PU College", location: "Ballari", detail: "II PUC (Class XII)", period: "2023" },
 ];

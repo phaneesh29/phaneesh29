@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import { Navbar } from "./Navbar";
 import { Hero } from "./Hero";
+import { AboutSection } from "./AboutSection";
 import { ProjectsSection } from "./ProjectsSection";
 import { GitHubHeatmap } from "./GitHubHeatmap";
 import { ArsenalAndTimeline } from "./ArsenalAndTimeline";
@@ -30,9 +31,16 @@ export function PortfolioApp() {
 
   return (
     <div className="min-h-screen bg-bg text-ink">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-ink focus:text-bg focus:px-4 focus:py-2 focus:text-xs focus:font-mono"
+      >
+        Skip to content
+      </a>
       <Navbar onOpenCommand={() => setCommandOpen(true)} />
-      <main>
+      <main id="main-content">
         <Hero artView={artView} onArtViewChange={setArtView} />
+        <AboutSection />
         <ProjectsSection />
         <GitHubHeatmap />
         <ArsenalAndTimeline />

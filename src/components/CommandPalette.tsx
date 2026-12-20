@@ -2,6 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { useRouter } from "next/navigation";
 import { Search, ArrowUpRight, Copy, X } from "lucide-react";
 import { PROFILE, PROJECTS } from "@/data/portfolio";
 import { ArtView } from "./PortraitMorphStage";
@@ -14,6 +15,7 @@ interface CommandPaletteProps {
 
 export function CommandPalette({ open, onClose, onSetArtView }: CommandPaletteProps) {
   const [query, setQuery] = useState("");
+  const router = useRouter();
 
   useEffect(() => {
     if (!open) setQuery("");
@@ -27,8 +29,10 @@ export function CommandPalette({ open, onClose, onSetArtView }: CommandPalettePr
 
     const all = [
       { id: "work", label: "Projects", meta: "Section", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: jump("#work") },
+      { id: "about", label: "About", meta: "Section", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: jump("#about") },
+      { id: "lab", label: "Lab & Experiments", meta: "Page", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: () => { onClose(); router.push("/lab"); } },
       { id: "activity", label: "GitHub Activity", meta: "Section", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: jump("#activity") },
-      { id: "stack", label: "Experience, Awards & Stack", meta: "Section", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: jump("#stack") },
+      { id: "stack", label: "Stack, Awards & Education", meta: "Section", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: jump("#stack") },
       { id: "contact", label: "Contact", meta: "Section", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: jump("#contact") },
       { id: "scene", label: "Hero: Sakura Scene", meta: "View", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: () => { onSetArtView("scene"); jump("#top")(); } },
       { id: "portrait", label: "Hero: Rising-Sun Portrait", meta: "View", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: () => { onSetArtView("portrait"); jump("#top")(); } },
@@ -47,7 +51,7 @@ export function CommandPalette({ open, onClose, onSetArtView }: CommandPalettePr
 
     const q = query.trim().toLowerCase();
     return q ? all.filter((i) => i.label.toLowerCase().includes(q) || i.meta.toLowerCase().includes(q)) : all;
-  }, [onClose, onSetArtView, query]);
+  }, [onClose, onSetArtView, query, router]);
 
   return (
     <AnimatePresence>
@@ -58,6 +62,9 @@ export function CommandPalette({ open, onClose, onSetArtView }: CommandPalettePr
           exit={{ opacity: 0 }}
           onClick={onClose}
           className="fixed inset-0 z-50 bg-ink/40 backdrop-blur-xs flex items-start justify-center pt-[14vh] px-4"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Command palette"
         >
           <motion.div
             initial={{ opacity: 0, y: -10 }}
@@ -75,6 +82,7 @@ export function CommandPalette({ open, onClose, onSetArtView }: CommandPalettePr
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 placeholder="Jump to..."
+                aria-label="Search commands"
                 className="w-full py-3.5 bg-transparent text-sm text-ink placeholder:text-ink-muted focus:outline-none"
               />
               <button type="button" onClick={onClose} aria-label="Close" className="text-ink-muted hover:text-ink cursor-pointer">

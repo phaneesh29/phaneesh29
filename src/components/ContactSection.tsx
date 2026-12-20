@@ -62,8 +62,8 @@ export function ContactSection() {
               <button
                 type="button"
                 onClick={() => copyText(PROFILE.email, "email")}
-                aria-label="Copy email"
-                className="text-ink-muted hover:text-ink cursor-pointer shrink-0"
+                aria-label="Copy email address"
+                className="inline-flex items-center justify-center min-w-[36px] min-h-[36px] text-ink-muted hover:text-ink cursor-pointer shrink-0"
               >
                 {copied === "email" ? <Check className="w-3.5 h-3.5 text-live" /> : <Copy className="w-3.5 h-3.5" />}
               </button>
@@ -76,18 +76,18 @@ export function ContactSection() {
               <button
                 type="button"
                 onClick={() => copyText(PROFILE.phone, "phone")}
-                aria-label="Copy phone"
-                className="text-ink-muted hover:text-ink cursor-pointer shrink-0"
+                aria-label="Copy phone number"
+                className="inline-flex items-center justify-center min-w-[36px] min-h-[36px] text-ink-muted hover:text-ink cursor-pointer shrink-0"
               >
                 {copied === "phone" ? <Check className="w-3.5 h-3.5 text-live" /> : <Copy className="w-3.5 h-3.5" />}
               </button>
             </div>
 
             <div className="flex items-center gap-5 pt-2 text-xs font-mono text-ink-secondary">
-              <a href={PROFILE.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-ink">
+              <a href={PROFILE.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 min-h-[36px] px-1 hover:text-ink">
                 GitHub <ArrowUpRight className="w-3 h-3" />
               </a>
-              <a href={PROFILE.linkedin} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-ink">
+              <a href={PROFILE.linkedin} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 min-h-[36px] px-1 hover:text-ink">
                 LinkedIn <ArrowUpRight className="w-3 h-3" />
               </a>
             </div>

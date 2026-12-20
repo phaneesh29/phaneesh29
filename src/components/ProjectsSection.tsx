@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, X } from "lucide-react";
 import { PROJECTS, ProjectItem } from "@/data/portfolio";
@@ -64,14 +65,14 @@ export function ProjectsSection() {
                     ))}
                   </div>
 
-                  <div className="flex items-center gap-3 shrink-0">
+                  <div className="flex items-center gap-1 shrink-0">
                     {project.github && (
                       <a
                         href={project.github}
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label={`${project.title} GitHub`}
-                        className="text-ink-muted hover:text-ink transition-colors"
+                        aria-label={`${project.title} GitHub repository`}
+                        className="inline-flex items-center justify-center min-w-[36px] min-h-[36px] text-ink-muted hover:text-ink transition-colors"
                       >
                         <GitHubIcon className="w-4 h-4" />
                       </a>
@@ -81,8 +82,8 @@ export function ProjectsSection() {
                         href={project.live}
                         target="_blank"
                         rel="noopener noreferrer"
-                        aria-label={`${project.title} live`}
-                        className="inline-flex items-center gap-0.5 text-[11px] font-mono text-ink-secondary hover:text-accent transition-colors"
+                        aria-label={`Open ${project.title} live app`}
+                        className="inline-flex items-center justify-center gap-0.5 min-w-[44px] min-h-[36px] px-2 text-[11px] font-mono text-ink-secondary hover:text-accent transition-colors"
                       >
                         Live <ArrowUpRight className="w-3.5 h-3.5" />
                       </a>
@@ -91,6 +92,18 @@ export function ProjectsSection() {
                 </div>
               </article>
             ))}
+          </div>
+
+          <div className="mt-12 pt-6 border-t border-border flex items-center justify-between gap-4">
+            <span className="text-xs font-mono text-ink-muted">
+              Smaller builds, hackathon prototypes &amp; home lab notes
+            </span>
+            <Link
+              href="/lab"
+              className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-[0.08em] text-accent hover:underline underline-offset-4 py-2 shrink-0"
+            >
+              Explore Lab <ArrowUpRight className="w-3.5 h-3.5" />
+            </Link>
           </div>
         </div>
       </section>
@@ -106,6 +119,7 @@ export function ProjectsSection() {
             className="fixed inset-0 z-50 bg-ink/40 backdrop-blur-xs flex items-center justify-center p-4"
             role="dialog"
             aria-modal="true"
+            aria-labelledby="project-modal-title"
           >
             <motion.div
               initial={{ opacity: 0, y: 12 }}
@@ -120,7 +134,7 @@ export function ProjectsSection() {
                   <p className="text-[11px] font-mono uppercase tracking-[0.12em] text-accent">
                     {selected.category} · {selected.year}
                   </p>
-                  <h3 className="text-2xl font-medium text-ink mt-1">
+                  <h3 id="project-modal-title" className="text-2xl font-medium text-ink mt-1">
                     {selected.title}
                   </h3>
                 </div>
