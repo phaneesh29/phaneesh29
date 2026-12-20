@@ -39,7 +39,7 @@ export function Hero({ artView, onArtViewChange }: HeroProps) {
           </h1>
 
           <p className="mt-6 text-base text-ink-secondary max-w-md leading-relaxed">
-            CS (AI &amp; ML) student at PES University building distributed RAG pipelines, multi-agent systems, and privacy-first web products.
+            CS (AI &amp; ML) undergrad at PES University. I build practical software with strong backend fundamentals and calm, minimal interfaces.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">

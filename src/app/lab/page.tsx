@@ -82,8 +82,8 @@ export default function LabPage() {
                 experiments.
               </span>
             </h1>
-            <p className="mt-5 text-sm sm:text-base text-ink-secondary leading-relaxed">
-              Smaller builds, hackathon prototypes, and ongoing infrastructure experiments that sit outside my main six projects.
+            <p className="mt-4 text-sm sm:text-base text-ink-secondary leading-relaxed">
+              Smaller builds, prototypes, and what I&apos;m exploring next.
             </p>
           </div>
 
@@ -116,15 +116,6 @@ export default function LabPage() {
                     <p className="mt-2 text-sm text-ink-secondary leading-relaxed">
                       {item.summary}
                     </p>
-
-                    <ul className="mt-4 space-y-1.5">
-                      {item.notes.map((note) => (
-                        <li key={note} className="text-xs text-ink-secondary flex gap-2 leading-relaxed">
-                          <span className="text-accent" aria-hidden="true">—</span>
-                          <span>{note}</span>
-                        </li>
-                      ))}
-                    </ul>
                   </div>
 
                   <div className="mt-6 pt-4 border-t border-border flex items-center justify-between gap-4">

@@ -26,23 +26,22 @@ export const PROFILE = {
 
 export const ABOUT_STORY = {
   eyebrow: "About",
-  headline: "Built for real use, shaped under the hood.",
+  headline: "Useful software, built with care.",
   paragraphs: [
-    "I build software that solves real problems I actually run into — Dropling and Locling started for my own everyday use, and Connectling came from a wish I’ve carried since 2020 to build my own meeting app (mesh WebRTC today, not SFU, and that trade-off still teaches me a lot).",
-    "What sets me apart is caring equally about what happens beneath the surface — queues, signaling, routing, latency, and cost — and keeping the interface calm and usable.",
+    "I build products around real problems — from private P2P utilities to distributed AI workflows. I care just as much about how systems hold up underneath as how calm they feel to use.",
   ],
   pillars: [
     {
-      label: "Under the Hood",
-      detail: "Queues, WebRTC signaling, model routing, latency, and keeping cloud overhead near zero.",
+      label: "Systems",
+      detail: "Queues, signaling, routing, latency, cost.",
     },
     {
-      label: "Systems + Design",
-      detail: "Pairing reliable backend architecture with restrained, readable interfaces.",
+      label: "Craft",
+      detail: "Reliable backends with minimal interfaces.",
     },
     {
-      label: "Home Lab & Tinkering",
-      detail: "Setting up an old desktop PC with Linux, Docker, and Cloudflare Tunnels to self-host and learn by doing.",
+      label: "Self-Hosting",
+      detail: "Linux, Docker, and local infrastructure.",
     },
   ],
 };
@@ -53,7 +52,6 @@ export interface LabItem {
   status: "Live" | "Hackathon" | "Ongoing";
   year: string;
   summary: string;
-  notes: string[];
   tech: string[];
   github?: string;
   live?: string;
@@ -65,45 +63,37 @@ export const LAB_EXPERIMENTS: LabItem[] = [
     title: "Browser AI",
     status: "Live",
     year: "2026",
-    summary: "An in-browser AI workspace experiment exploring fast, responsive client-side interaction patterns.",
-    notes: [
-      "Built as a lightweight playground for testing AI UX directly inside the browser.",
-      "Long-term step toward exploring browser-native workspace tools.",
-    ],
+    summary: "In-browser AI workspace experiment.",
     tech: ["TypeScript", "React", "Vite"],
     github: "https://github.com/phaneesh29/browser_ai",
-    live: "https://browser-ai-iota.vercel.app",
+    live: "https://zerolocal.vercel.app",
   },
   {
     id: "circuitmind",
     title: "CircuitMind",
     status: "Hackathon",
     year: "2026",
-    summary: "AI-assisted semiconductor BOM and inventory tool built for Udyoga Pramoda Hackathon 2026 (2nd Prize).",
-    notes: [
-      "Parses structured CSV and raw BOM text into manageable component inventories.",
-      "Focused on practical tooling for hardware builders rather than generic chat wrappers.",
-    ],
-    tech: ["TypeScript", "AI Parsing", "CSV / BOM"],
+    summary: "AI semiconductor BOM and inventory tool. 2nd Prize, 2026.",
+    tech: ["TypeScript", "AI", "CSV / BOM"],
     github: "https://github.com/phaneesh29/ai-inventory",
   },
 ];
 
 export const LAB_EXPLORATIONS = [
   {
-    title: "Home Lab on an Old Desktop PC",
+    title: "Home Lab",
     tag: "Self-Hosting",
-    detail: "Configuring Linux, Docker, and Cloudflare Tunnels to host personal services, experiment safely, and learn networking hands-on.",
+    detail: "Self-hosting services with Linux, Docker, and Cloudflare Tunnels.",
   },
   {
-    title: "Browser-Native Workspaces",
-    tag: "Long-Term Goal",
-    detail: "Exploring how local state, clean UI, and practical AI tooling can feel cohesive right inside a single browser tab.",
+    title: "Browser Workspaces",
+    tag: "Exploring",
+    detail: "Local state and practical AI tools inside one tab.",
   },
   {
-    title: "Distributed Systems & Local AI",
-    tag: "Next 12 Months",
-    detail: "Going deeper on signaling architectures (mesh vs. SFU), durable queues, and running smaller local models efficiently.",
+    title: "Systems & Local AI",
+    tag: "Focus",
+    detail: "Durable queues, WebRTC scaling, and compact local models.",
   },
 ];
 
