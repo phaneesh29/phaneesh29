@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { PROFILE } from "@/data/portfolio";
 import { GitHubIcon, LinkedInIcon } from "./BrandIcons";
@@ -13,10 +14,15 @@ interface HeroProps {
 
 export function Hero({ artView, onArtViewChange }: HeroProps) {
   return (
-    <section id="top" className="pt-14 sm:pt-20 pb-20 sm:pb-28 px-5 sm:px-8">
+    <section id="top" className="pt-14 sm:pt-20 pb-20 sm:pb-24 px-5 sm:px-8">
       <div className="mx-auto max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
         {/* Left column */}
-        <div className="lg:col-span-7 min-w-0">
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+          className="lg:col-span-7 min-w-0"
+        >
           <div className="inline-flex items-center gap-2 text-xs font-mono text-ink-muted mb-6">
             <span className="w-1.5 h-1.5 rounded-full bg-live" />
             <span>{PROFILE.availability}</span>
@@ -33,7 +39,7 @@ export function Hero({ artView, onArtViewChange }: HeroProps) {
           </h1>
 
           <p className="mt-6 text-base text-ink-secondary max-w-md leading-relaxed">
-            CS (AI &amp; ML) student at PES University building RAG pipelines, autonomous agents, and real-time web products.
+            CS (AI &amp; ML) student at PES University building distributed RAG pipelines, multi-agent systems, and privacy-first web products.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -51,21 +57,33 @@ export function Hero({ artView, onArtViewChange }: HeroProps) {
             </a>
           </div>
 
-          {/* Quiet key facts */}
-          <div className="mt-12 pt-6 border-t border-border flex flex-wrap items-center gap-x-10 gap-y-4">
+          {/* Highlight row */}
+          <div className="mt-12 pt-6 border-t border-border flex flex-wrap items-center gap-x-8 gap-y-4">
             <div>
-              <p className="text-lg font-medium text-ink tabular-nums">33</p>
+              <p className="text-base font-medium text-ink tabular-nums">1,680+</p>
               <p className="text-[11px] font-mono text-ink-muted uppercase tracking-[0.08em]">
-                Repositories
+                Contributions · Yr
               </p>
             </div>
             <div>
-              <p className="text-lg font-medium text-ink">PES &apos;27</p>
+              <p className="text-base font-medium text-ink">6 Flagship</p>
+              <p className="text-[11px] font-mono text-ink-muted uppercase tracking-[0.08em]">
+                Shipped Apps
+              </p>
+            </div>
+            <div>
+              <p className="text-base font-medium text-ink">AI &amp; Systems</p>
+              <p className="text-[11px] font-mono text-ink-muted uppercase tracking-[0.08em]">
+                WebRTC · P2P
+              </p>
+            </div>
+            <div>
+              <p className="text-base font-medium text-ink">PES &apos;27</p>
               <p className="text-[11px] font-mono text-ink-muted uppercase tracking-[0.08em]">
                 B.Tech AI &amp; ML
               </p>
             </div>
-            <div className="flex items-center gap-3 ml-0 sm:ml-auto">
+            <div className="flex items-center gap-2.5 sm:ml-auto">
               <a
                 href={PROFILE.github}
                 target="_blank"
@@ -86,7 +104,7 @@ export function Hero({ artView, onArtViewChange }: HeroProps) {
               </a>
             </div>
           </div>
-        </div>
+        </motion.div>
 
         {/* Right column */}
         <div className="lg:col-span-5">

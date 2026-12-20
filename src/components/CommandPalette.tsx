@@ -26,8 +26,9 @@ export function CommandPalette({ open, onClose, onSetArtView }: CommandPalettePr
     };
 
     const all = [
-      { id: "work", label: "Work", meta: "Section", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: jump("#work") },
-      { id: "stack", label: "Stack & Education", meta: "Section", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: jump("#stack") },
+      { id: "work", label: "Projects", meta: "Section", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: jump("#work") },
+      { id: "activity", label: "GitHub Activity", meta: "Section", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: jump("#activity") },
+      { id: "stack", label: "Experience, Awards & Stack", meta: "Section", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: jump("#stack") },
       { id: "contact", label: "Contact", meta: "Section", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: jump("#contact") },
       { id: "scene", label: "Hero: Sakura Scene", meta: "View", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: () => { onSetArtView("scene"); jump("#top")(); } },
       { id: "portrait", label: "Hero: Rising-Sun Portrait", meta: "View", icon: <ArrowUpRight className="w-3.5 h-3.5" />, action: () => { onSetArtView("portrait"); jump("#top")(); } },

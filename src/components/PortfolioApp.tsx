@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import { Navbar } from "./Navbar";
 import { Hero } from "./Hero";
 import { ProjectsSection } from "./ProjectsSection";
+import { GitHubHeatmap } from "./GitHubHeatmap";
 import { ArsenalAndTimeline } from "./ArsenalAndTimeline";
 import { ContactSection } from "./ContactSection";
 import { Footer } from "./Footer";
@@ -33,6 +34,7 @@ export function PortfolioApp() {
       <main>
         <Hero artView={artView} onArtViewChange={setArtView} />
         <ProjectsSection />
+        <GitHubHeatmap />
         <ArsenalAndTimeline />
         <ContactSection />
       </main>

@@ -1,22 +1,13 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, X } from "lucide-react";
-import { ARCHIVE, PROJECTS, ProjectItem } from "@/data/portfolio";
+import { PROJECTS, ProjectItem } from "@/data/portfolio";
 import { GitHubIcon } from "./BrandIcons";
-import { cn } from "@/lib/utils";
-
-const FILTERS = ["All", "AI", "Full-Stack", "Real-Time"] as const;
 
 export function ProjectsSection() {
   const [selected, setSelected] = useState<ProjectItem | null>(null);
-  const [filter, setFilter] = useState<(typeof FILTERS)[number]>("All");
-
-  const filteredArchive = useMemo(
-    () => (filter === "All" ? ARCHIVE : ARCHIVE.filter((r) => r.category === filter)),
-    [filter]
-  );
 
   return (
     <>
@@ -32,7 +23,7 @@ export function ProjectsSection() {
               </h2>
             </div>
             <span className="hidden sm:inline text-xs font-mono text-ink-muted">
-              01 — 06
+              01 — 0{PROJECTS.length}
             </span>
           </div>
 
@@ -40,7 +31,7 @@ export function ProjectsSection() {
             {PROJECTS.map((project, idx) => (
               <article
                 key={project.id}
-                className="group border-t border-border-strong pt-5 flex flex-col justify-between"
+                className="group border-t border-border-strong hover:border-accent pt-5 flex flex-col justify-between transition-all duration-300 hover:-translate-y-0.5"
               >
                 <div>
                   <div className="flex items-center justify-between text-[11px] font-mono text-ink-muted mb-3">
@@ -65,105 +56,41 @@ export function ProjectsSection() {
                 </div>
 
                 <div className="mt-5 flex items-center justify-between gap-4">
-                  <div className="flex flex-wrap gap-2">
+                  <div className="flex flex-wrap gap-x-3 gap-y-1">
                     {project.tech.map((t) => (
-                      <span
-                        key={t}
-                        className="text-[11px] font-mono text-ink-muted"
-                      >
+                      <span key={t} className="text-[11px] font-mono text-ink-muted">
                         {t}
                       </span>
                     ))}
                   </div>
 
                   <div className="flex items-center gap-3 shrink-0">
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`${project.title} GitHub`}
-                      className="text-ink-muted hover:text-ink transition-colors"
-                    >
-                      <GitHubIcon className="w-4 h-4" />
-                    </a>
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${project.title} GitHub`}
+                        className="text-ink-muted hover:text-ink transition-colors"
+                      >
+                        <GitHubIcon className="w-4 h-4" />
+                      </a>
+                    )}
                     {project.live && (
                       <a
                         href={project.live}
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`${project.title} live`}
-                        className="text-ink-muted hover:text-accent transition-colors"
+                        className="inline-flex items-center gap-0.5 text-[11px] font-mono text-ink-secondary hover:text-accent transition-colors"
                       >
-                        <ArrowUpRight className="w-4 h-4" />
+                        Live <ArrowUpRight className="w-3.5 h-3.5" />
                       </a>
                     )}
                   </div>
                 </div>
               </article>
             ))}
-          </div>
-
-          {/* Quiet Archive Ledger */}
-          <div className="mt-24 pt-12 border-t border-border">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
-              <h3 className="text-lg font-medium text-ink">Archive</h3>
-              <div className="flex flex-wrap gap-1.5">
-                {FILTERS.map((cat) => (
-                  <button
-                    key={cat}
-                    type="button"
-                    onClick={() => setFilter(cat)}
-                    className={cn(
-                      "px-3 py-1 text-[11px] font-mono border transition-colors cursor-pointer",
-                      filter === cat
-                        ? "bg-ink text-bg border-ink"
-                        : "bg-surface text-ink-secondary border-border hover:border-ink"
-                    )}
-                  >
-                    {cat}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            <div className="divide-y divide-border border-y border-border">
-              {filteredArchive.map((repo) => (
-                <div
-                  key={repo.name}
-                  className="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 sm:gap-6"
-                >
-                  <div className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4 min-w-0">
-                    <span className="text-sm font-medium text-ink shrink-0">
-                      {repo.name}
-                    </span>
-                    <span className="text-xs text-ink-muted truncate">
-                      {repo.summary}
-                    </span>
-                  </div>
-                  <div className="flex items-center gap-4 shrink-0 text-[11px] font-mono text-ink-muted">
-                    <span>{repo.language}</span>
-                    <a
-                      href={repo.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:text-ink transition-colors"
-                    >
-                      Code
-                    </a>
-                    {repo.live && (
-                      <a
-                        href={repo.live}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="hover:text-accent transition-colors inline-flex items-center gap-0.5"
-                      >
-                        Live <ArrowUpRight className="w-3 h-3" />
-                      </a>
-                    )}
-                  </div>
-                </div>
-              ))}
-            </div>
           </div>
         </div>
       </section>
@@ -225,22 +152,24 @@ export function ProjectsSection() {
               </ul>
 
               <div className="mt-7 pt-5 border-t border-border flex items-center gap-3">
-                <a
-                  href={selected.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-ink text-bg text-xs uppercase tracking-[0.1em] hover:bg-accent transition-colors"
-                >
-                  <GitHubIcon className="w-3.5 h-3.5" /> Source
-                </a>
                 {selected.live && (
                   <a
                     href={selected.live}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 px-4 py-2 border border-border-strong text-ink text-xs uppercase tracking-[0.1em] hover:border-ink transition-colors"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 bg-ink text-bg text-xs uppercase tracking-[0.1em] hover:bg-accent transition-colors"
                   >
-                    Live <ArrowUpRight className="w-3.5 h-3.5" />
+                    Visit App <ArrowUpRight className="w-3.5 h-3.5" />
+                  </a>
+                )}
+                {selected.github && (
+                  <a
+                    href={selected.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-4 py-2 border border-border-strong text-ink text-xs uppercase tracking-[0.1em] hover:border-ink transition-colors"
+                  >
+                    <GitHubIcon className="w-3.5 h-3.5" /> Source
                   </a>
                 )}
               </div>

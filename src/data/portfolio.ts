@@ -1,22 +1,13 @@
 export interface ProjectItem {
   id: string;
   title: string;
-  category: "AI" | "Full-Stack" | "Real-Time" | "ML";
+  category: "P2P" | "Real-Time" | "AI" | "Full-Stack" | "Privacy";
   year: string;
   summary: string;
   architecture: string;
   highlights: string[];
   tech: string[];
-  github: string;
-  live?: string;
-}
-
-export interface ArchiveItem {
-  name: string;
-  summary: string;
-  category: "AI" | "Full-Stack" | "Real-Time";
-  language: string;
-  github: string;
+  github?: string;
   live?: string;
 }
 
@@ -30,38 +21,69 @@ export const PROFILE = {
   github: "https://github.com/phaneesh29",
   linkedin: "https://www.linkedin.com/in/sreephaneesh-kanugovi",
   degree: "B.Tech CSE (AI & ML), PES University · 2023–2027",
-  cgpa: "CGPA 7.67",
+  cgpa: "7.71 / 10",
   availability: "Open to roles & select projects",
 };
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: "vidling",
-    title: "Vidling",
-    category: "AI",
+    id: "dropling",
+    title: "Dropling",
+    category: "P2P",
     year: "2026",
-    summary: "Automated whiteboard explainer video pipeline powered by Mistral and Remotion.",
-    architecture: "Prompt → Mistral Codestral → Voxtral TTS → Remotion + RoughJS → FFmpeg",
+    summary: "Direct browser-to-browser file, folder, and video sharing with encrypted ephemeral side chat.",
+    architecture: "WebRTC DataChannel · QR / Link Rooms · Knock-to-Allow · Zero Cloud Storage",
     highlights: [
-      "Generates structured scene storyboards with Mistral Codestral.",
-      "Syncs Mistral Voxtral narration to animated RoughJS visuals.",
-      "Masters final video output with Remotion and FFmpeg.",
+      "Transfers files directly peer-to-peer with no sign-up and no size limits.",
+      "Rooms auto-expire in 30 minutes with Knock-to-Allow approval.",
+      "Stores transfer history strictly on-device with zero cloud storage.",
     ],
-    tech: ["Mistral", "Remotion", "FFmpeg"],
-    github: "https://github.com/phaneesh29/video_gen_pipeline",
+    tech: ["WebRTC", "P2P", "Encryption"],
+    live: "https://dropling.vercel.app",
+  },
+  {
+    id: "locling",
+    title: "Locling",
+    category: "Privacy",
+    year: "2026",
+    summary: "Private live location sharing for families and friends with invite-only circles and instant pause.",
+    architecture: "Invite-Only Circles · Background Updates · Android App (v1.1.4 APK) · Web Client",
+    highlights: [
+      "Built for trusted circles with granular visibility controls and one-tap pause.",
+      "Supports real-time background location updates and battery status previews.",
+      "Ships across web and Android APK for everyday family use.",
+    ],
+    tech: ["Privacy", "Real-Time", "Android"],
+    live: "https://locling.vercel.app",
+  },
+  {
+    id: "connectling",
+    title: "Connectling",
+    category: "Real-Time",
+    year: "2026",
+    summary: "Private peer-to-peer video conferencing and drop-in audio spaces with zero persistent recordings.",
+    architecture: "WebRTC Full-Mesh · Socket.IO Signaling · Express · PostgreSQL · Drizzle · BetterAuth",
+    highlights: [
+      "Manages dynamic room states, host handoffs, and active peer heartbeats.",
+      "Type-safe REST APIs and relational schemas via Drizzle ORM, PostgreSQL, and Zod.",
+      "Session-based authentication with BetterAuth and RBAC for private rooms.",
+    ],
+    tech: ["WebRTC", "Socket.IO", "Drizzle"],
+    live: "https://connectling.vercel.app",
+    github: "https://github.com/phaneesh29/meety",
   },
   {
     id: "devnews",
     title: "DEV.NEWS",
     category: "AI",
     year: "2026",
-    summary: "Multi-agent developer news deck for curating high-signal technical stories.",
-    architecture: "Feeds → Multi-Agent Triage → Ranked Digest → Next.js UI",
+    summary: "Autonomous multi-agent swarm coordinating 5 specialized agents to curate technical news.",
+    architecture: "OpenAI Agent SDK · Vercel AI SDK · Parallel Scrape & Fact-Check · Next.js Deck",
     highlights: [
-      "Triages and deduplicates developer news using coordinated agents.",
-      "Clean, responsive TypeScript + Next.js reading interface.",
+      "Coordinates 5 specialized agents to scrape, deduplicate, and fact-check dispatches.",
+      "Built a reactive command deck with agent telemetry and editorial review flows.",
     ],
-    tech: ["Next.js", "TypeScript", "Agents"],
+    tech: ["OpenAI Agents", "Vercel AI SDK", "Next.js"],
     github: "https://github.com/phaneesh29/news",
     live: "https://devbits-app.vercel.app/",
   },
@@ -70,11 +92,11 @@ export const PROJECTS: ProjectItem[] = [
     title: "Email AI Pro",
     category: "Full-Stack",
     year: "2026",
-    summary: "Serverless AI email responder built on two Vercel functions and zero Redis.",
+    summary: "Serverless AI email responder powered by two Vercel functions, webhooks, and zero Redis.",
     architecture: "Resend Webhook → /api/webhook → Upstash QStash → /api/worker → Reply",
     highlights: [
-      "Decouples webhook latency using Upstash QStash signed retries.",
-      "Zero persistent worker processes or Redis infrastructure.",
+      "Decouples webhook latency using signed Upstash QStash HTTP queues and retries.",
+      "Eliminates Redis and persistent worker processes entirely.",
     ],
     tech: ["TypeScript", "Resend", "QStash"],
     github: "https://github.com/phaneesh29/email-ai-pro",
@@ -82,76 +104,50 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: "notebooklm",
-    title: "NotebookLM Clone",
+    title: "NotebookLM",
     category: "AI",
     year: "2026",
-    summary: "Multi-source RAG knowledge workspace with Qdrant vectors and grounded citations.",
-    architecture: "MinIO → BullMQ + Redis → Qdrant → Gemini Pro RAG",
+    summary: "Distributed RAG knowledge workspace with Qdrant vector search, async queues, and source citations.",
+    architecture: "Next.js 16 · Express 5 · BullMQ + Redis · MinIO → Qdrant → Gemini Context Cache",
     highlights: [
-      "Async document ingestion via BullMQ workers and Redis.",
-      "Semantic retrieval in Qdrant with real-time source citations.",
+      "Asynchronous document ingestion and parsing pipeline built on BullMQ and Redis.",
+      "Sub-second semantic retrieval using Qdrant and MinIO S3-compatible storage.",
+      "Gemini API context caching with grounded source citation mapping.",
     ],
-    tech: ["Next.js 16", "Qdrant", "Gemini"],
+    tech: ["Qdrant", "BullMQ", "Gemini"],
     github: "https://github.com/phaneesh29/notebooklm",
-  },
-  {
-    id: "meety",
-    title: "Meety",
-    category: "Real-Time",
-    year: "2026",
-    summary: "Low-latency full-mesh WebRTC video conferencing with typed PostgreSQL persistence.",
-    architecture: "WebRTC Full-Mesh + Socket.IO Signaling + Express 5 + Drizzle/PG",
-    highlights: [
-      "Peer-to-peer media rooms with resilient Socket.IO signaling.",
-      "Auth and webhooks wired with Clerk, Svix, and Drizzle ORM.",
-    ],
-    tech: ["WebRTC", "Socket.IO", "Drizzle"],
-    github: "https://github.com/phaneesh29/meety",
-    live: "https://meety-sand.vercel.app",
-  },
-  {
-    id: "router",
-    title: "Adaptive LLM Router",
-    category: "ML",
-    year: "2025",
-    summary: "SmolLM2-360M confidence-aware routing to cut hallucinations and API cost.",
-    architecture: "Prompt → SmolLM2-360M Confidence Gate → Local or Cloud Model",
-    highlights: [
-      "Estimates response confidence locally before escalating.",
-      "Lowers cloud inference cost while protecting accuracy.",
-    ],
-    tech: ["Python", "SmolLM2", "Routing"],
-    github: "https://github.com/phaneesh29/Proactive-Routing-for-Hallucination",
   },
 ];
 
-export const ARCHIVE: ArchiveItem[] = [
-  { name: "ai-inventory", summary: "BOM & inventory parsing workspace.", category: "AI", language: "TypeScript", github: "https://github.com/phaneesh29/ai-inventory" },
-  { name: "vouxai", summary: "Containerized full-stack AI platform.", category: "AI", language: "TypeScript", github: "https://github.com/phaneesh29/vouxai" },
-  { name: "browser_ai", summary: "In-browser AI web interface.", category: "AI", language: "TypeScript", github: "https://github.com/phaneesh29/browser_ai", live: "https://browser-ai-iota.vercel.app" },
-  { name: "talkrooms200", summary: "Real-time chat & WebRTC voice rooms.", category: "Real-Time", language: "JavaScript", github: "https://github.com/phaneesh29/talkrooms200", live: "https://talkrooms200.vercel.app" },
-  { name: "Sales_Genie", summary: "AI SDR outreach & research assistant.", category: "AI", language: "JavaScript", github: "https://github.com/phaneesh29/Sales_Genie", live: "https://ai-sdr-black.vercel.app" },
-  { name: "agency_portfolio", summary: "Next.js client studio showcase.", category: "Full-Stack", language: "TypeScript", github: "https://github.com/phaneesh29/agency_portfolio", live: "https://agency-portfolio-lake.vercel.app" },
-  { name: "learnify-lms-backend", summary: "Modular LMS API backend.", category: "Full-Stack", language: "JavaScript", github: "https://github.com/phaneesh29/learnify-lms-backend" },
-  { name: "car_rental_sql", summary: "SQL-backed booking & fleet app.", category: "Full-Stack", language: "JavaScript", github: "https://github.com/phaneesh29/car_rental_sql" },
-  { name: "lokat", summary: "Location-aware backend service.", category: "Full-Stack", language: "JavaScript", github: "https://github.com/phaneesh29/lokat", live: "https://lokat-backend.vercel.app" },
-  { name: "blogiie", summary: "Full-stack publishing platform.", category: "Full-Stack", language: "JavaScript", github: "https://github.com/phaneesh29/blogiie", live: "https://blogie-two.vercel.app" },
+export const EXPERIENCE = [
+  {
+    role: "Research Intern — ZeroTrace",
+    org: "PESU Intelligent Labs (PESU PI)",
+    location: "Bengaluru",
+    period: "June – July 2026",
+    summary:
+      "Researched LLM watermarking and synthetic text detection for AI traceability and text provenance evaluation.",
+  },
+];
+
+export const ACHIEVEMENTS = [
+  {
+    title: "Runner-Up (2nd Prize)",
+    event: "Udyoga Pramoda Hackathon 2026",
+    summary: "Built CircuitMind, an AI-based inventory management system for semiconductor components.",
+    github: "https://github.com/phaneesh29/ai-inventory",
+  },
 ];
 
 export const STACK = [
-  { group: "AI & ML", items: ["OpenAI Agents", "Vercel AI SDK", "Gemini", "Mistral", "RAG", "Qdrant", "MCP", "LangChain"] },
-  { group: "Frontend", items: ["Next.js", "React 19", "TypeScript", "Tailwind CSS", "Framer Motion", "Remotion"] },
-  { group: "Backend", items: ["Node.js", "Express 5", "Hono", "Socket.IO", "WebRTC", "BullMQ", "Redis", "QStash"] },
-  { group: "Data & Infra", items: ["PostgreSQL", "MongoDB", "Drizzle ORM", "Python", "Docker", "Linux", "FFmpeg"] },
+  { group: "Languages", items: ["JavaScript", "TypeScript", "Python", "C", "SQL"] },
+  { group: "Frontend", items: ["React", "Next.js", "Tailwind CSS", "HTML5", "CSS3"] },
+  { group: "Backend", items: ["Node.js", "Express", "Hono", "Socket.IO", "WebRTC", "BullMQ"] },
+  { group: "Data & Infra", items: ["PostgreSQL", "MongoDB", "Qdrant", "Redis", "MinIO", "Docker", "Linux", "Drizzle ORM"] },
+  { group: "AI & Systems", items: ["OpenAI Agent SDK", "Vercel AI SDK", "Gemini", "RAG", "AI Agents", "MCP"] },
 ];
 
 export const EDUCATION = [
-  { school: "PES University", detail: "B.Tech CSE (AI & ML)", period: "2023–2027", meta: "CGPA 7.67" },
-  { school: "Narayana PU College", detail: "Class XII · PCM & Electronics", period: "2023", meta: "81%" },
-];
-
-export const CERTIFICATIONS = [
-  { title: "Frontend Developer (React)", issuer: "HackerRank", year: "2024" },
-  { title: "Complete Python Bootcamp", issuer: "Udemy", year: "2023" },
-  { title: "Responsive Web Design", issuer: "freeCodeCamp", year: "2023" },
+  { school: "PES University", location: "Bengaluru", detail: "B.Tech CSE (AI & ML)", period: "2023–2027", meta: "CGPA 7.71/10" },
+  { school: "Narayana PU College", location: "Ballari", detail: "II PUC (Class XII)", period: "2023", meta: "81%" },
 ];
